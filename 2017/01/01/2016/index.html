@@ -27,6 +27,17 @@
   
   <link rel="stylesheet" href="/css/style.css" type="text/css">
 
+  <script>
+    if (location.hostname === "chinafishnews.github.io" &&
+        navigator.doNotTrack !== "1" && !navigator.globalPrivacyControl) {
+      (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        c[a]("consentv2", {ad_Storage: "denied", analytics_Storage: "denied"});
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "101myvfbrkf");
+    }
+  </script>
 </head>
 
 <body>
@@ -309,6 +320,7 @@
       <footer id="footer">
   <div id="footer-info" class="outer">
     &copy; 2026 含笑饮砒霜
+    <a href="/privacy.html">隐私说明</a>
   </div>
 </footer>
 
