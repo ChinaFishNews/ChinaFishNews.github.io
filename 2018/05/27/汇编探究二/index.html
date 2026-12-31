@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" >
+  <title>汇编探究二 | 含笑饮砒霜</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <meta name="description" content="将汇编代码还原成高级代码使用工具ida 或 hopper,我这里使用的是ida,ida有64位和32位两个版本，这里使用64位
+将编译包拖到ida中，按住control+滚动鼠标可控制窗口大小
+
+funcAdd函数
+
+一步一步粗略转换成OC语言
+int var4 = wo;
+int var8 = w1;
+printf(&amp;quot;test&amp;quot;) // 获取常量test
+int global">
+<meta property="og:type" content="article">
+<meta property="og:title" content="汇编探究二">
+<meta property="og:url" content="http://chinafish.news/2018/05/27/汇编探究二/index.html">
+<meta property="og:site_name" content="含笑饮砒霜">
+<meta property="og:description" content="将汇编代码还原成高级代码使用工具ida 或 hopper,我这里使用的是ida,ida有64位和32位两个版本，这里使用64位
+将编译包拖到ida中，按住control+滚动鼠标可控制窗口大小
+
+funcAdd函数
+
+一步一步粗略转换成OC语言
+int var4 = wo;
+int var8 = w1;
+printf(&amp;quot;test&amp;quot;) // 获取常量test
+int global">
+<meta property="og:image" content="http://fishnews.cn/2018_05_25_05.gif">
+<meta property="og:image" content="http://fishnews.cn/2018_05_25_04.png">
+<meta property="og:image" content="http://fishnews.cn/2018_05_26-01.png">
+<meta property="og:image" content="http://fishnews.cn/2018_05_26_02.png">
+<meta property="og:image" content="http://fishnews.cn/2018_05_26_03.png">
+<meta property="og:image" content="http://fishnews.cn/2018_05_26_04.png">
+<meta property="og:image" content="http://fishnews.cn/2018_05_26_06.png">
+<meta property="og:image" content="http://fishnews.cn/2018_05_26_07.png">
+<meta property="og:image" content="http://fishnews.cn/2018_05_26_11.png">
+<meta property="og:image" content="http://fishnews.cn/2018_05_26_09.png">
+<meta property="og:image" content="http://fishnews.cn/2018_05_26_10.png">
+<meta property="og:image" content="http://fishnews.cn/2018_05_26_12.png">
+<meta property="og:image" content="http://fishnews.cn/2018_05_26_13.png">
+<meta property="og:image" content="http://fishnews.cn/2018_05_26_15.png">
+<meta property="og:image" content="http://fishnews.cn/2018_05_26_16.png">
+<meta property="og:image" content="http://fishnews.cn/2018_05_26_18.png">
+<meta property="og:image" content="http://fishnews.cn/2018_05_26_19.png">
+<meta property="og:updated_time" content="2018-12-02T14:34:31.912Z">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="汇编探究二">
+<meta name="twitter:description" content="将汇编代码还原成高级代码使用工具ida 或 hopper,我这里使用的是ida,ida有64位和32位两个版本，这里使用64位
+将编译包拖到ida中，按住control+滚动鼠标可控制窗口大小
+
+funcAdd函数
+
+一步一步粗略转换成OC语言
+int var4 = wo;
+int var8 = w1;
+printf(&amp;quot;test&amp;quot;) // 获取常量test
+int global">
+  
+    <link rel="alternative" href="/atom.xml" title="含笑饮砒霜" type="application/atom+xml">
+  
+  
+    <link rel="icon" href="/favicon.png">
+  
+  <link rel="stylesheet" href="/css/style.css" type="text/css">
+
+</head>
+
+<body>
+  <div id="container">
+    <div class="left-col">
+    <div class="overlay"></div>
+<div class="intrude-less">
+	<header id="header" class="inner">
+		<a href="/" class="profilepic">
+			
+			<img lazy-src="http://tp1.sinaimg.cn/2185265952/180/5686790740/1" class="js-avatar">
+			
+		</a>
+
+		<hgroup>
+		  <h1 class="header-author"><a href="/">含笑饮砒霜</a></h1>
+		</hgroup>
+
+		
+		<p class="header-subtitle">如果可以打造非凡应用 为什么要止步于过得去</p>
+		
+
+		
+			<div class="switch-btn">
+				<div class="icon">
+					<div class="icon-ctn">
+						<div class="icon-wrap icon-house" data-idx="0">
+							<div class="birdhouse"></div>
+							<div class="birdhouse_holes"></div>
+						</div>
+						<div class="icon-wrap icon-ribbon hide" data-idx="1">
+							<div class="ribbon"></div>
+						</div>
+						
+						<div class="icon-wrap icon-link hide" data-idx="2">
+							<div class="loopback_l"></div>
+							<div class="loopback_r"></div>
+						</div>
+						
+						
+						<div class="icon-wrap icon-me hide" data-idx="3">
+							<div class="user"></div>
+							<div class="shoulder"></div>
+						</div>
+						
+					</div>
+					
+				</div>
+				<div class="tips-box hide">
+					<div class="tips-arrow"></div>
+					<ul class="tips-inner">
+						<li>菜单</li>
+						<li>标签</li>
+						
+						<li>友情链接</li>
+						
+						
+						<li>关于我</li>
+						
+					</ul>
+				</div>
+			</div>
+		
+
+		<div class="switch-area">
+			<div class="switch-wrap">
+				<section class="switch-part switch-part1">
+					<nav class="header-menu">
+						<ul>
+						
+							<li><a href="/">主页</a></li>
+				        
+							<li><a href="/archives">概览</a></li>
+				        
+							<li><a href="/categories/进阶">进阶</a></li>
+				        
+							<li><a href="/categories/OC">OC</a></li>
+				        
+							<li><a href="/categories/Swift">Swift</a></li>
+				        
+							<li><a href="/categories/随笔">随笔</a></li>
+				        
+							<li><a href="/categories/转载">转载</a></li>
+				        
+						</ul>
+					</nav>
+					<nav class="header-nav">
+						<div class="social">
+							
+								<a class="github" target="_blank" href="https://github.com/ChinaFishNews" title="github">github</a>
+					        
+								<a class="weibo" target="_blank" href="http://weibo.com/2185265952/profile?topnav=1&wvr=6&is_all=1" title="weibo">weibo</a>
+					        
+								<a class="twitter" target="_blank" href="https://twitter.com/fishnewsdream" title="twitter">twitter</a>
+					        
+								<a class="linkedin" target="_blank" href="http://www.linkedin.com/in/新闻-余-ab2b19101?trk=nav_responsive_tab_profile_pic" title="linkedin">linkedin</a>
+					        
+						</div>
+					</nav>
+				</section>
+				
+				
+				<section class="switch-part switch-part2">
+					<div class="widget tagcloud" id="js-tagcloud">
+						<a href="/tags/2018/" style="font-size: 10px;">2018</a> <a href="/tags/2019/" style="font-size: 10px;">2019</a> <a href="/tags/2020/" style="font-size: 10px;">2020</a> <a href="/tags/2021/" style="font-size: 10px;">2021</a> <a href="/tags/2023/" style="font-size: 10px;">2023</a> <a href="/tags/2024/" style="font-size: 10px;">2024</a> <a href="/tags/2025/" style="font-size: 10px;">2025</a> <a href="/tags/2026/" style="font-size: 10px;">2026</a> <a href="/tags/AVPlayer、MoviePlayer/" style="font-size: 10px;">AVPlayer、MoviePlayer</a> <a href="/tags/Alfred，goshell，iterm2，Oh-My-Zsh，pp助手/" style="font-size: 10px;">Alfred，goshell，iterm2，Oh My Zsh，pp助手</a> <a href="/tags/Asstrill-Shadowsocks-云梯，壁虎漫步-Lattern-Firefly/" style="font-size: 10px;">Asstrill,Shadowsocks,云梯，壁虎漫步,Lattern,Firefly</a> <a href="/tags/Autolayout/" style="font-size: 10px;">Autolayout</a> <a href="/tags/BugHD/" style="font-size: 10px;">BugHD</a> <a href="/tags/Cocoapods/" style="font-size: 10px;">Cocoapods</a> <a href="/tags/Coding-net/" style="font-size: 10px;">Coding.net</a> <a href="/tags/Core-Graphics/" style="font-size: 10px;">Core Graphics</a> <a href="/tags/Core-ML-Siri-AVFoundation/" style="font-size: 10px;">Core ML, Siri, AVFoundation</a> <a href="/tags/Core-ML-Vision-人脸识别/" style="font-size: 10px;">Core ML, Vision,人脸识别</a> <a href="/tags/Cycript/" style="font-size: 10px;">Cycript</a> <a href="/tags/Fabric/" style="font-size: 15px;">Fabric</a> <a href="/tags/Git，GitHub-回滚，仓库/" style="font-size: 10px;">Git，GitHub,回滚，仓库</a> <a href="/tags/LLDB-逆向-安全攻防/" style="font-size: 10px;">LLDB,逆向,安全攻防</a> <a href="/tags/Leaks，Allocations-Time-Profiler/" style="font-size: 10px;">Leaks，Allocations,Time Profiler</a> <a href="/tags/MD5-SHA256-AES-RSA/" style="font-size: 10px;">MD5,SHA256,AES,RSA</a> <a href="/tags/MMPDeepSleepPreventer-后台无限运行/" style="font-size: 10px;">MMPDeepSleepPreventer,后台无限运行</a> <a href="/tags/MarkDown、Mou、Macdown/" style="font-size: 10px;">MarkDown、Mou、Macdown</a> <a href="/tags/NSThread-NSOperation-GCD/" style="font-size: 10px;">NSThread,NSOperation,GCD</a> <a href="/tags/Openfire-Spark/" style="font-size: 10px;">Openfire,Spark</a> <a href="/tags/ReactiveCocoa-block/" style="font-size: 10px;">ReactiveCocoa,block</a> <a href="/tags/Reveal/" style="font-size: 10px;">Reveal</a> <a href="/tags/Ruby，Cycript/" style="font-size: 10px;">Ruby，Cycript</a> <a href="/tags/RunLoop-CFRunLoopRef/" style="font-size: 10px;">RunLoop,CFRunLoopRef</a> <a href="/tags/RunTime/" style="font-size: 10px;">RunTime</a> <a href="/tags/UITableView-ResponderChain/" style="font-size: 10px;">UITableView,ResponderChain</a> <a href="/tags/Vision-文字检测，VNDetectTextRectanglesRequest/" style="font-size: 10px;">Vision,文字检测，VNDetectTextRectanglesRequest</a> <a href="/tags/Vision-目标跟踪，VNDetectedObjectObservation-VNSequenceRequestHandler/" style="font-size: 10px;">Vision,目标跟踪，VNDetectedObjectObservation,VNSequenceRequestHandler</a> <a href="/tags/YYKit/" style="font-size: 10px;">YYKit</a> <a href="/tags/class-dump-MachO/" style="font-size: 10px;">class-dump,MachO</a> <a href="/tags/coremlTools-scikitLearn-Python-Anaconda/" style="font-size: 15px;">coremlTools,scikitLearn,Python,Anaconda</a> <a href="/tags/人工智能，机器学习，CoreML-Vision/" style="font-size: 10px;">人工智能，机器学习，CoreML, Vision</a> <a href="/tags/免证书，免数据线/" style="font-size: 10px;">免证书，免数据线</a> <a href="/tags/动态注入/" style="font-size: 10px;">动态注入</a> <a href="/tags/奇巧淫技/" style="font-size: 10px;">奇巧淫技</a> <a href="/tags/奇技淫巧/" style="font-size: 10px;">奇技淫巧</a> <a href="/tags/拖延症/" style="font-size: 10px;">拖延症</a> <a href="/tags/支付宝SDK/" style="font-size: 10px;">支付宝SDK</a> <a href="/tags/机器学习，人工智能，CoreML-Vision-ARKit/" style="font-size: 10px;">机器学习，人工智能，CoreML, Vision, ARKit</a> <a href="/tags/求婚视频/" style="font-size: 10px;">求婚视频</a> <a href="/tags/汇编，寄存器/" style="font-size: 15px;">汇编，寄存器</a> <a href="/tags/沙画请柬/" style="font-size: 10px;">沙画请柬</a> <a href="/tags/环信SDK/" style="font-size: 10px;">环信SDK</a> <a href="/tags/装逼，特技/" style="font-size: 10px;">装逼，特技</a> <a href="/tags/证书，Application-Loader/" style="font-size: 10px;">证书，Application Loader</a> <a href="/tags/转载/" style="font-size: 20px;">转载</a> <a href="/tags/逆向-安全攻防/" style="font-size: 10px;">逆向,安全攻防</a> <a href="/tags/逆向工程/" style="font-size: 10px;">逆向工程</a> <a href="/tags/随笔/" style="font-size: 10px;">随笔</a>
+					</div>
+				</section>
+				
+				
+				
+				<section class="switch-part switch-part3">
+					<div id="js-friends">
+					
+			          <a target="_blank" class="main-nav-link switch-friends-link" href="http://blog.devtang.com">唐巧的博客</a>
+			        
+			          <a target="_blank" class="main-nav-link switch-friends-link" href="http://www.superqq.com">刚刚在线</a>
+			        
+			          <a target="_blank" class="main-nav-link switch-friends-link" href="http://jj59.com">九九文章网</a>
+			        
+			          <a target="_blank" class="main-nav-link switch-friends-link" href="http://www.cocoachina.com">CocoaChina</a>
+			        
+			          <a target="_blank" class="main-nav-link switch-friends-link" href="http://blog.csdn.net/yiyaaixuexi/">念茜的博客</a>
+			        
+			        </div>
+				</section>
+				
+
+				
+				
+				<section class="switch-part switch-part4">
+				
+					<div id="js-aboutme">14级毕业生,专注于iOS开发。创建Objective-C、Swift技术开发交流群201556264,欢迎加入，共同提高!</div>
+				</section>
+				
+			</div>
+		</div>
+	</header>				
+</div>
+
+    </div>
+    <div class="mid-col">
+      <nav id="mobile-nav">
+  	<div class="overlay">
+  		<div class="slider-trigger"></div>
+  		<h1 class="header-author js-mobile-header hide">含笑饮砒霜</h1>
+  	</div>
+	<div class="intrude-less">
+		<header id="header" class="inner">
+			<div class="profilepic">
+			
+				<img lazy-src="http://tp1.sinaimg.cn/2185265952/180/5686790740/1" class="js-avatar">
+			
+			</div>
+			<hgroup>
+			  <h1 class="header-author">含笑饮砒霜</h1>
+			</hgroup>
+			
+			<p class="header-subtitle">如果可以打造非凡应用 为什么要止步于过得去</p>
+			
+			<nav class="header-menu">
+				<ul>
+				
+					<li><a href="/">主页</a></li>
+		        
+					<li><a href="/archives">概览</a></li>
+		        
+					<li><a href="/categories/进阶">进阶</a></li>
+		        
+					<li><a href="/categories/OC">OC</a></li>
+		        
+					<li><a href="/categories/Swift">Swift</a></li>
+		        
+					<li><a href="/categories/随笔">随笔</a></li>
+		        
+					<li><a href="/categories/转载">转载</a></li>
+		        
+		        <div class="clearfix"></div>
+				</ul>
+			</nav>
+			<nav class="header-nav">
+				<div class="social">
+					
+						<a class="github" target="_blank" href="https://github.com/ChinaFishNews" title="github">github</a>
+			        
+						<a class="weibo" target="_blank" href="http://weibo.com/2185265952/profile?topnav=1&wvr=6&is_all=1" title="weibo">weibo</a>
+			        
+						<a class="twitter" target="_blank" href="https://twitter.com/fishnewsdream" title="twitter">twitter</a>
+			        
+						<a class="linkedin" target="_blank" href="http://www.linkedin.com/in/新闻-余-ab2b19101?trk=nav_responsive_tab_profile_pic" title="linkedin">linkedin</a>
+			        
+				</div>
+			</nav>
+		</header>				
+	</div>
+</nav>
+
+      <div class="body-wrap"><article id="post-汇编探究二" class="article article-type-post" itemscope itemprop="blogPost">
+  
+    <div class="article-meta">
+      <a href="/2018/05/27/汇编探究二/" class="article-date">
+  	<time datetime="2018-05-26T16:00:00.000Z" itemprop="datePublished">2018-05-27</time>
+</a>
+    </div>
+  
+  <div class="article-inner">
+    
+      <input type="hidden" class="isFancy" />
+    
+    
+      <header class="article-header">
+        
+  
+    <h1 class="article-title" itemprop="name">
+      汇编探究二
+    </h1>
+  
+
+      </header>
+      
+      <div class="article-info article-info-post">
+        
+	<div class="article-tag tagcloud">
+		<ul class="article-tag-list"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/汇编，寄存器/">汇编，寄存器</a></li></ul>
+	</div>
+
+        
+	<div class="article-category tagcloud">
+	<a class="article-category-link" href="/categories/OC/">OC</a>
+	</div>
+
+
+        <div class="clearfix"></div>
+      </div>
+      
+    
+    <div class="article-entry" itemprop="articleBody">
+      
+        <p><br></p>
+<iframe frameborder="no" border="0" marginwidth="0" marginheight="0" width="330" height="86" src="//music.163.com/outchain/player?type=2&id=559162460&auto=0&height=66"></iframe>
+
+
+<h3 id="u5C06_u6C47_u7F16_u4EE3_u7801_u8FD8_u539F_u6210_u9AD8_u7EA7_u4EE3_u7801"><a href="#u5C06_u6C47_u7F16_u4EE3_u7801_u8FD8_u539F_u6210_u9AD8_u7EA7_u4EE3_u7801" class="headerlink" title="将汇编代码还原成高级代码"></a>将汇编代码还原成高级代码</h3><p>使用工具<a href="https://pan.baidu.com/s/1ZIWEL09nwNI7epwUu1VRow" target="_blank" rel="external">ida</a> 或 <a href="https://pan.baidu.com/s/1bkUy-dbj3-MSnsfokUGysQ" target="_blank" rel="external">hopper</a>,我这里使用的是<code>ida</code>,<code>ida</code>有64位和32位两个版本，这里使用64位</p>
+<p>将编译包拖到ida中，按住<code>control</code>+滚动鼠标可控制窗口大小</p>
+<p><img src="http://fishnews.cn/2018_05_25_05.gif" alt=""></p>
+<p><code>funcAdd</code>函数</p>
+<p><img src="http://fishnews.cn/2018_05_25_04.png" alt=""></p>
+<p>一步一步粗略转换成OC语言</p>
+<pre><code>int var4 = wo;
+int var8 = w1;
+printf(&quot;test&quot;) // 获取常量test
+int global = x30; // 全能局变量
+int w1 = var4;
+int w8 = var8;
+int w8 = w1 + w8;
+int w1 = x30;
+int w8 = w8 + w1;
+int varc = wo;
+return x8
+</code></pre><p>自下而上逐渐精简最后变为</p>
+<pre><code>printf(&quot;test&quot;) // 获取常量test
+return var4 + var8 + global;
+</code></pre><p>可见这个<code>funcAdd</code>函数是一个含有两个基础类型变量返回值也为基础类型的一个函数</p>
+<p>还原高级代码的过程，通常并不知道参数类型，这要参照上下文及使用到的寄存器来粗略判断</p>
+<p>还原后要判断还原的是否正确可以将还原后的包拖到<code>ida</code>中，查看汇编代码和还原前的是否的一致</p>
+<h3 id="u5E38_u7528_u6807_u8BC6_u6307_u4EE4"><a href="#u5E38_u7528_u6807_u8BC6_u6307_u4EE4" class="headerlink" title="常用标识指令"></a>常用标识指令</h3><p>CMP 把一个寄存器的内容和另一个寄存器的内容或立即数进行比较。但不存储结果，只是正确的更改标志。一般CMP做完判断后会进行跳转，后面通常会跟上B指令</p>
+<ul>
+<li>BL 标号：跳转到标号处执行</li>
+<li>B.GT  标号：比较结果是<strong>大于（greater than）</strong>，执行标号，否则不跳转</li>
+<li>B.GE  标号：比较结果是<strong>大于等于（greater than or equal to）</strong>，执行标号，否则不跳转</li>
+<li>B.EQ  标号：比较结果是<strong>等于</strong>，执行标号，否则不跳转</li>
+<li>B.HI  标号：比较结果是<strong>无符号大于</strong>，执行标号，否则不跳转</li>
+</ul>
+<h3 id="if_u8BED_u53E5"><a href="#if_u8BED_u53E5" class="headerlink" title="if语句"></a>if语句</h3><pre><code>int global = 16;
+
+void function(int a, int b) {
+    if (a &gt; global) {
+        global = a;
+    } else {
+        global = b;
+    }
+}
+
+int main(int argc, char * argv[]) {
+    function(10, 20);
+}
+</code></pre><p><img src="http://fishnews.cn/2018_05_26-01.png" alt=""></p>
+<h3 id="u5FAA_u73AF"><a href="#u5FAA_u73AF" class="headerlink" title="循环"></a>循环</h3><p><code>do while</code>循环</p>
+<pre><code>int sum = 0;
+int i = 0;
+do {
+    sum += i;
+} while (i &lt; 100);
+</code></pre><p><img src="http://fishnews.cn/2018_05_26_02.png" alt=""></p>
+<p><code>while</code>循环</p>
+<pre><code>int sum = 0;
+int i = 0;
+while (i &lt; 100) {
+sum += i;
+}
+</code></pre><p><img src="http://fishnews.cn/2018_05_26_03.png" alt=""></p>
+<p><code>for</code>循环</p>
+<pre><code> for (int i = 0; i &lt; 100; i++) {
+    printf(&quot;hello world&quot;);
+}
+</code></pre><p><img src="http://fishnews.cn/2018_05_26_04.png" alt=""></p>
+<p><code>switch</code>循环</p>
+<ul>
+<li>在switch语句的分支比较少的时候（少于4的时候没有意义）没有必要使用此结构，相当于if</li>
+<li>各个分支常量的差值较大的时候，编译器会在效率还是内存进行取舍，这个时候编译器还是会编译成类似于if，else的结构</li>
+<li>在分支比较多的时候：在编译的时候会生成一个表（跳转表每个地址四个字节）</li>
+</ul>
+<figure class="highlight cpp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br></pre></td><td class="code"><pre><span class="line"><span class="function"><span class="keyword">void</span> <span class="title">func</span> <span class="params">(<span class="keyword">int</span> a)</span> </span>&#123;</span><br><span class="line">	<span class="keyword">switch</span> (a) &#123;</span><br><span class="line">		<span class="keyword">case</span> <span class="number">1</span>:</span><br><span class="line">			<span class="built_in">printf</span>(<span class="string">"this is one"</span>);</span><br><span class="line">		<span class="keyword">break</span>;</span><br><span class="line">		<span class="keyword">case</span> <span class="number">2</span>:</span><br><span class="line">			<span class="built_in">printf</span>(<span class="string">"this is two"</span>);</span><br><span class="line">		<span class="keyword">break</span>;</span><br><span class="line">		<span class="keyword">case</span> <span class="number">3</span>:</span><br><span class="line">			<span class="built_in">printf</span>(<span class="string">"this is three"</span>);</span><br><span class="line">		<span class="keyword">break</span>;</span><br><span class="line">		<span class="keyword">default</span>:</span><br><span class="line">			<span class="built_in">printf</span>(<span class="string">"this is else"</span>);</span><br><span class="line">		<span class="keyword">break</span>;</span><br><span class="line">		&#125;</span><br><span class="line">	&#125;</span><br><span class="line">	</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="keyword">int</span> <span class="title">main</span><span class="params">(<span class="keyword">int</span> argc, <span class="keyword">char</span> * argv[])</span> </span>&#123;</span><br><span class="line">	func(<span class="number">2</span>);</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<p><img src="http://fishnews.cn/2018_05_26_06.png" alt=""></p>
+<pre><code>void func (int a) {
+    switch (a) {
+        case 1:
+            printf(&quot;this is one&quot;);
+            break;
+        case 2:
+            printf(&quot;this is two&quot;);
+            break;
+        case 3:
+            printf(&quot;this is three&quot;);
+            break;
+        case 4:
+            printf(&quot;this is four&quot;);
+            break;
+        case 5:
+            printf(&quot;this is five&quot;);
+            break;
+        default:
+            printf(&quot;this is else&quot;);
+            break;
+    }
+}
+
+int main(int argc, char * argv[]) {
+    func(6);
+}
+</code></pre><p><img src="http://fishnews.cn/2018_05_26_07.png" alt=""></p>
+<h3 id="u7F16_u8BD1_u5668_u4F18_u5316"><a href="#u7F16_u8BD1_u5668_u4F18_u5316" class="headerlink" title="编译器优化"></a>编译器优化</h3><p>上面看到的这些汇编代码，都是在<code>DEBUG</code>调试状态下的代码，可以发现会有很多冗余代码，寄存器和内存的各种读取等，其实在<code>RELEASE</code>模式下🍎对我们的汇编代码做了一层优化，如果想在<code>DEBUG</code>模式下也做一层优化需要额外设置</p>
+<p><img src="http://fishnews.cn/2018_05_26_11.png" alt=""></p>
+<p>测试代码</p>
+<pre><code>int main(int argc, char * argv[]) {
+    int a = 10;
+    int b = 20;
+    int c = a + b;
+    NSLog(@&quot;%d&quot;,c);
+
+    @autoreleasepool {
+        return UIApplicationMain(argc, argv, nil, NSStringFromClass([AppDelegate class]));
+    }
+}
+</code></pre><p>优化前</p>
+<p><img src="http://fishnews.cn/2018_05_26_09.png" alt=""></p>
+<p>优化后</p>
+<p><img src="http://fishnews.cn/2018_05_26_10.png" alt=""></p>
+<h3 id="u5BC4_u5B58_u5668_u4E0E_u591A_u7EBF_u7A0B"><a href="#u5BC4_u5B58_u5668_u4E0E_u591A_u7EBF_u7A0B" class="headerlink" title="寄存器与多线程"></a>寄存器与多线程</h3><p>注意，寄存器的读写其实是线程不安全的，但是，我们的操作系统在切换线程的时候，对当前线程在使用的寄存器进行了一层保护，操作系统内部有一个结构体，记录在使用的寄存器状态，当再次线程切换回来的时候会去获取使用到的寄存器的值。而这一切操作系统已经帮我们搞定了，不需要人为干预</p>
+<h3 id="u6307_u9488_u76F8_u5173"><a href="#u6307_u9488_u76F8_u5173" class="headerlink" title="指针相关"></a>指针相关</h3><blockquote>
+<p>编译器决定了指针不能做乘法和除法。指针加减的结果，其实就是由针指向的数据类型<strong>宽度</strong>决定的，它的运算单位是数据类型的宽度</p>
+</blockquote>
+<p><img src="http://fishnews.cn/2018_05_26_12.png" alt=""></p>
+<p><img src="http://fishnews.cn/2018_05_26_13.png" alt=""></p>
+<pre><code>int main(int argc, char * argv[]) {
+    int *a;
+       int b = 6;
+    a = &amp;b;
+    }
+}
+</code></pre><p><img src="http://fishnews.cn/2018_05_26_15.png" alt=""></p>
+<pre><code>int main(int argc, char * argv[]) {
+    char *a;
+    char b = *a;
+    return 1;
+}
+</code></pre><p><img src="http://fishnews.cn/2018_05_26_16.png" alt=""></p>
+<p><img src="http://fishnews.cn/2018_05_26_18.png" alt=""></p>
+<p><img src="http://fishnews.cn/2018_05_26_19.png" alt=""></p>
+<hr>
+<p>如有任何疑问或问题请联系我:fishnewsdream@gmail.com,欢迎交流，共同提高！</p>
+<p>Objective-C/Swift技术开发交流群201556264，讨论何种技术并不受限，欢迎各位大牛百家争鸣！</p>
+<p>微信公众号<code>OldDriverWeekly</code>，欢迎关注并提出宝贵意见</p>
+<p><a href="https://juejin.im/user/5a52075e6fb9a01c9d31b107" target="_blank" rel="external">老司机iOS周报</a>,欢迎关注或订阅</p>
+<p><a href="http://www.ggteach.com/index.html" target="_blank" rel="external">刚刚在线工作室</a>，欢迎关注或提出建设性意见！</p>
+<p><a href="http://bbs.ggteach.com" target="_blank" rel="external">刚刚在线论坛</a>, 欢迎踊跃提问或解答！</p>
+<p>如有转载，请注明出处，谢谢！</p>
+
+      
+    </div>
+    
+  </div>
+  
+    
+<nav id="article-nav">
+  
+    <a href="/2018/05/29/class-dump和MachO文件/" id="article-nav-newer" class="article-nav-link-wrap">
+      <strong class="article-nav-caption"><</strong>
+      <div class="article-nav-title">
+        
+          class-dump和MachO文件
+        
+      </div>
+    </a>
+  
+  
+    <a href="/2018/05/19/5.19/" id="article-nav-older" class="article-nav-link-wrap">
+      <div class="article-nav-title">5.19</div>
+      <strong class="article-nav-caption">></strong>
+    </a>
+  
+</nav>
+
+  
+</article>
+
+
+<div class="share_jia">
+	<!-- JiaThis Button BEGIN -->
+	<div class="jiathis_style">
+		<span class="jiathis_txt">分享到: &nbsp; </span>
+		<a class="jiathis_button_facebook"></a> 
+    <a class="jiathis_button_twitter"></a>
+    <a class="jiathis_button_plus"></a> 
+    <a class="jiathis_button_tsina"></a>
+		<a class="jiathis_button_cqq"></a>
+		<a class="jiathis_button_douban"></a>
+		<a class="jiathis_button_weixin"></a>
+		<a class="jiathis_button_tumblr"></a>
+    <a href="http://www.jiathis.com/share" class="jiathis jiathis_txt jtico jtico_jiathis" target="_blank"></a>
+	</div>
+	<script type="text/javascript" src="http://v3.jiathis.com/code/jia.js?uid=1405949716054953" charset="utf-8"></script>
+	<!-- JiaThis Button END -->
+</div>
+
+
+
+
+<div class="share_addthis">
+  <div class="sharing addthis_toolbox share">
+    <a class="addthis_button_facebook_like"></a>
+    <a class="addthis_button_tweet"></a>
+    <a class="addthis_button_google_plusone" g:plusone:size="medium"></a>
+    <a class="addthis_counter addthis_pill_style"></a>
+  </div>
+  <script type="text/javascript" src="//s7.addthis.com/js/300/addthis_widget.js#pubid=ra-560c64c35486b3d4" async="async"></script>
+</div>
+
+
+
+
+<div class="duoshuo">
+	<!-- 多说评论框 start -->
+	<div class="ds-thread" data-thread-key="汇编探究二" data-title="汇编探究二" data-url="http://chinafish.news/2018/05/27/汇编探究二/"></div>
+	<!-- 多说评论框 end -->
+	<!-- 多说公共JS代码 start (一个网页只需插入一次) -->
+	<script type="text/javascript">
+	var duoshuoQuery = {short_name:"true"};
+	(function() {
+		var ds = document.createElement('script');
+		ds.type = 'text/javascript';ds.async = true;
+		ds.src = (document.location.protocol == 'https:' ? 'https:' : 'http:') + '//static.duoshuo.com/embed.js';
+		ds.charset = 'UTF-8';
+		(document.getElementsByTagName('head')[0] 
+		 || document.getElementsByTagName('body')[0]).appendChild(ds);
+	})();
+	</script>
+	<!-- 多说公共JS代码 end -->
+</div>
+
+
+
+
+</div>
+      <footer id="footer">
+  <div class="outer">
+    <div id="footer-info">
+    	<div class="footer-left">
+    		&copy; 2026 含笑饮砒霜
+    	</div>
+      	<div class="footer-right">
+      		<a href="http://hexo.io/" target="_blank">Hexo</a>  Theme <a href="https://github.com/litten/hexo-theme-yilia" target="_blank">Yilia</a> by Litten
+      	</div>
+    </div>
+  </div>
+<script async src="https://dn-lbstatics.qbox.me/busuanzi/2.3/busuanzi.pure.mini.js">
+</script>
+<span id="busuanzi_container_site_pv">
+    本站总访问量<span id="busuanzi_value_site_pv"></span>次
+</span>
+<span id="busuanzi_container_page_pv">
+  本文总阅读量<span id="busuanzi_value_page_pv"></span>次
+</span>
+</footer>
+
+    </div>
+    
+  <link rel="stylesheet" href="/fancybox/jquery.fancybox.css" type="text/css">
+
+
+<script>
+	var yiliaConfig = {
+		fancybox: true,
+		mathjax: true,
+		animate: true,
+		isHome: false,
+		isPost: true,
+		isArchive: false,
+		isTag: false,
+		isCategory: false,
+		open_in_new: false
+	}
+</script>
+<script src="http://7.url.cn/edu/jslib/comb/require-2.1.6,jquery-1.9.1.min.js" type="text/javascript"></script>
+<script src="/js/main.js" type="text/javascript"></script>
+
+
+
+
+
+
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+    tex2jax: {
+        inlineMath: [ ['$','$'], ["\\(","\\)"]  ],
+        processEscapes: true,
+        skipTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+    }
+});
+
+MathJax.Hub.Queue(function() {
+    var all = MathJax.Hub.getAllJax(), i;
+    for(i=0; i < all.length; i += 1) {
+        all[i].SourceElement().parentNode.className += ' has-jax';                 
+    }       
+});
+</script>
+
+<script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
+</script>
+
+
+  </div>
+</body>
+</html>
